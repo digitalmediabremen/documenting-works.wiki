@@ -11,3 +11,14 @@ reflections on the qualities of offline documentations compared to online docume
 
 - relatively inexpensive
 - reach
+
+## list of offline formats
+
+- buch
+- künstlerkatalog
+
+## list of online formats
+
+- website
+- showreel
+- …
