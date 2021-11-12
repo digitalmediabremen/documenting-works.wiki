@@ -1,1 +1,1 @@
-Welcome to the documenting-works wiki!
+an artistic/design *portfolio* ( aka the *Mappe* ) is usually comprised of a collection of documentations of works. this wiki is concerned with discussing the portfolio as well as the documentation of individual works and projects.
