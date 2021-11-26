@@ -9,23 +9,6 @@
     - project sketch / project funding application
     - showreel
 
-## how can works be ordered?
-
-by …
-
-- chronological
-- discipline ( e.g product design, interior design …  )
-- medium
-- analogy
-- (interactive: let user decide))
-
-## when, where and how to release a documentation?
-
-- @REF(Luiz Zanotello: The Aerographer)
-    - quite a strategic descision to offer it to selected places first
-- [list of places] see [DM compendium](https://blogs.digitalmedia-bremen.de/compendium/)
-- exclusiveness can also be a thing you decide to use
-
 ## commercial vs non-commercial portfolios
 
 ## how do other disciplines document their works?
@@ -73,8 +56,9 @@ incl *the relation between text and image*
 - notation ( zB musikalische noten ) 
 - process documentation [Documenting Process](http://dm-hb.de/dmdp)
 - hoaxes or fantastic stories
-- tutorial +
+- tutorial
 - bauplan ( inkl die besondere form der dokumentation in der die eigentliche arbeit ein anleitung dafür ist etwas selber zu bauen )
+- patent
 
 ## is it ok to document unfinished ( never-realized or simulated ) works?
 
