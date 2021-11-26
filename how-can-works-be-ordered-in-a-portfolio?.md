@@ -6,4 +6,5 @@ by …
 - discipline ( e.g product design, interior design …  )
 - medium
 - analogy
+- importance
 - (interactive: let user decide))
