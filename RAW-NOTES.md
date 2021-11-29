@@ -1,5 +1,8 @@
 # documenting-works / themensammlung
 
+- @question(where can a portfolio serve in the creation of a *public image*?)
+    - @question(should a web-based portfolio have a news section? or a blog?) see https://github.com/digitalmediabremen/documents/blob/master/Directions_for_Process_Documentations.md
+    - what about CV ( incl awards )?
 - @question(discuss the relation between text + image/video in documentations)
 - @question(honesty and documentations ( e.g how much photoshop is legitimate ))
 - @question(should you publish your documentation if the work *is* the documentation ( i.e werbart, video art ))
