@@ -5,12 +5,18 @@
     - what about CV ( incl awards )?
 - @question(discuss the relation between text + image/video in documentations)
 - @question(honesty and documentations ( e.g how much photoshop is legitimate ))
-- @question(should you publish your documentation if the work *is* the documentation ( i.e werbart, video art ))
-- @question()
-- related but not-exactly-the-same formats:
+- @question(should you publish your documentation if the work *is* the documentation ( e.g web-art, video-art ))
+- @question(is it ok to show documentations in exhibitions instead of the actual work?)
+- @question(is it ok to have other do *your* documentation? ( e.g being interviewed or "when documentation become documentaries" ))
+- @question(what comes first an exhibition or a documentation? (i.e documentation as probe into whether a work is closed or open))
+- @question(being strategic about publishing workds ( + "on sending works to specific places: if people do not reply in 3 days … it s gone"))
+- @question(how *strict* should one be about the artistic integrity of the documentation of a work? ( e.g it s redicolous to have somebody interfer with a work but what about the documention? ))
+- @question(why are everybody else’s documentations always so cool? "the filter: it s like with popular music from back then … only the *good* tracks make it into the present.")
+- related but not-exactly-the-same formats as a documentation:
     - technical rider
     - project sketch / project funding application
     - showreel
+    - documentary
 
 ## commercial vs non-commercial portfolios
 
